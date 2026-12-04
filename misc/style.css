@@ -1,0 +1,7 @@
+.success {
+  background-color: #e6ffe6; /* light green */
+}
+
+.fail {
+  background-color: #ffe6e6; /* light red */
+}

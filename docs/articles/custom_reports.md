@@ -50,7 +50,7 @@ summary(model)
 
 **Reproducibility Checks**  
 
-- ❌cereal_data: **REPRODUCTION FAILED** Fingerprints are not identical.
+- ✅cereal_data: REPRODUCTION SUCCESSFUL
 
 - ✅model: REPRODUCTION SUCCESSFUL
 
@@ -92,7 +92,7 @@ summary(model2)
 
 - ✅animals: REPRODUCTION SUCCESSFUL
 
-- ❌model2: **REPRODUCTION FAILED** Fingerprints are not identical.
+- ✅model2: REPRODUCTION SUCCESSFUL
 
   
   
@@ -150,10 +150,10 @@ knitr::kable(repro_table)
 
 | Chunk  | Variable      | Success |
 |:-------|:--------------|:--------|
-| cereal | cereal_data   | FALSE   |
+| cereal | cereal_data   | TRUE    |
 | cereal | model         | TRUE    |
 | lm     | animals       | TRUE    |
-| lm     | model2        | FALSE   |
+| lm     | model2        | TRUE    |
 | random | .Random.seed  | FALSE   |
 | random | fixed_numbers | TRUE    |
 | random | numbers       | FALSE   |
@@ -178,3 +178,40 @@ if (nrow(repro_table) > 0) {
 ```
 
 ![](custom_reports_files/figure-html/unnamed-chunk-4-1.png)
+
+## Foldable reports
+
+Using the following code, we can wrap the reproducibility report into a
+foldable report that takes up minimal space in the document and can be
+expanded for details:
+
+``` r
+
+options(reproducibleRchunks.templates = list(
+  html = paste0(
+    '<details class="repro-card">\n',
+    '<summary>Click here for the ${title}</summary>\n',
+    '<div class="repro-card-body" style="padding: 0.75rem; background: #f5f5f5;">\n\n',
+    '${content}\n\n',
+    '</div>\n',
+    '</details>\n'
+  )
+))
+```
+
+And here is a code chunk with the foldable reproducibility report:
+
+``` r
+
+set.seed(98345)
+more_numbers <- rnorm(10, mean = 0, sd = 1)
+```
+
+Click here for the Code Chunk Reproduction Report
+
+- ✅more_numbers: REPRODUCTION SUCCESSFUL
+
+Note that the document used some CSS commands to format the appearance
+of the report. See the document source code for the definitions of the
+classe `.repro-card` and `.repro-card-body` if you want to use this
+exact style.

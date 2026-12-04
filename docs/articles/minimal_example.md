@@ -37,7 +37,7 @@ model <- lm(y~x)
 
 ###### Code Chunk Reproduction Report
 
-- ❌model: **REPRODUCTION FAILED** Fingerprints are not identical.
+- ✅model: REPRODUCTION SUCCESSFUL
 
 - ✅x: REPRODUCTION SUCCESSFUL
 

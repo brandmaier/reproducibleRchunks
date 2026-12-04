@@ -89,7 +89,7 @@ summary(model)
 
 ###### Code Chunk Reproduction Report
 
-- ❌model: **REPRODUCTION FAILED** Fingerprints are not identical.
+- ✅model: REPRODUCTION SUCCESSFUL
 
 ## Bootstrap Coefficients
 

@@ -108,6 +108,9 @@ fa_result
 
 ###### Code Chunk Reproduction Report
 
+\[x\] Reproduction error! Variable .Random.seed was not defined in this
+chunk!
+
 - ✅bfi_subset: REPRODUCTION SUCCESSFUL
 
 - ❌fa_result: **REPRODUCTION FAILED** Fingerprints are not identical.

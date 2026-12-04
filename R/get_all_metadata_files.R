@@ -13,5 +13,5 @@ get_all_metadata_files <- function() {
   suffix <- paste0(".", default_filetype())
 
   candidates <- files[startsWith(files, prefix) & endsWith(files, suffix)]
-  candidates[file_test("-f", candidates)]
+  candidates[utils::file_test("-f", candidates)]
 }

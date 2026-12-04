@@ -108,27 +108,27 @@
             {
               "type": "character",
               "attributes": {},
-              "value": ["5.1"]
+              "value": ["6.0"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["2025"]
+              "value": ["2026"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["06"]
+              "value": ["04"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["13"]
+              "value": ["24"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["88306"]
+              "value": ["89956"]
             },
             {
               "type": "character",
@@ -138,12 +138,12 @@
             {
               "type": "character",
               "attributes": {},
-              "value": ["R version 4.5.1 (2025-06-13 ucrt)"]
+              "value": ["R version 4.6.0 (2026-04-24 ucrt)"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["Great Square Root"]
+              "value": ["Because it was There"]
             }
           ]
         },
@@ -171,7 +171,7 @@
             {
               "type": "integer",
               "attributes": {},
-              "value": [1, 2, 1]
+              "value": [1, 2, 21]
             }
           ]
         },
@@ -195,17 +195,17 @@
         {
           "type": "character",
           "attributes": {},
-          "value": ["6286c6e66b67fa6ce39a9e560fb454383e140ca60f432c679f46092de360e0fc"]
+          "value": ["b4378115833f3f034de0cbdc4da6cc47bb1bb60d98cb901e082e0b1daedfe3b6"]
         },
         {
           "type": "character",
           "attributes": {},
-          "value": ["18ffbb0f16cbbda22150c703cf8d7086dc4c6fb40eea4f7895b01298402e4010"]
+          "value": ["c5b9bf124da2a11218adb86f2df02629e75f84e7498d6d79ecb8941fb337b933"]
         },
         {
           "type": "character",
           "attributes": {},
-          "value": ["fa82918c50e128ad34780c6d2fa33743ef2ac43820f693a9b88506e964d25387"]
+          "value": ["7138456d1b332aa43c4b8a04404bf861d4ce2d8a2d93b1b686bd3ccbe37b1ac0"]
         }
       ]
     }

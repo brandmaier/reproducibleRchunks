@@ -1,0 +1,21 @@
+---
+title: "Untitled"
+output: html_document
+date: "2025-09-10"
+css: style.css
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+
+library(reproducibleRchunks)
+```
+
+## R Markdown
+
+Some text and code:
+
+```{r, attr.source='.failu'}
+# Some code
+plot(cars)
+```
