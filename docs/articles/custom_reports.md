@@ -112,8 +112,8 @@ numbers <- rnorm(10, mean = 0, sd = 1)
 
 **Reproducibility Checks**  
 
-\[x\] Reproduction error! Variable .Random.seed was not defined in this
-chunk!
+- ❌Reproduction error! Variable .Random.seed was not defined in this
+  chunk!
 
 - ✅fixed_numbers: REPRODUCTION SUCCESSFUL
 

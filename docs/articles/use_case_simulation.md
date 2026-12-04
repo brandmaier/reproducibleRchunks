@@ -41,8 +41,8 @@ results <- apply(conditions, 1, function(row) {
 
 ###### Code Chunk Reproduction Report
 
-\[x\] Reproduction error! Variable .Random.seed was not defined in this
-chunk!
+- ❌Reproduction error! Variable .Random.seed was not defined in this
+  chunk!
 
 - ❌results: **REPRODUCTION FAILED** Fingerprints are not identical.
 

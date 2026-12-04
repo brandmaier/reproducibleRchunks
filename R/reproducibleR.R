@@ -211,8 +211,8 @@ reproducibleR <- function(options) {
       original_value <- get(var, envir = repro_env)
 
       if (!(var %in% current_vars)) {
-        result <- paste0(
-            fail_symbol(),
+        result <- paste0("- ",
+            fail_symbol(output_format),
             "Reproduction error! Variable ",
             var,
             " was not defined in this chunk!"

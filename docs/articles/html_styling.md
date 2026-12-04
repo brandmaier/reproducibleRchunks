@@ -41,8 +41,8 @@ rnd <- rnorm(1)
 
 ##### Code Chunk Reproduction Report
 
-\[x\] Reproduction error! Variable .Random.seed was not defined in this
-chunk!
+- ❌Reproduction error! Variable .Random.seed was not defined in this
+  chunk!
 
 - ❌rnd: **REPRODUCTION FAILED** Fingerprints are not identical.
 
