@@ -23,12 +23,14 @@ certain tolerance.
 For example, the following code should return `TRUE` in both instances:
 
 ``` r
+
 all.equal(5, 2+3)
 ```
 
     ## [1] TRUE
 
 ``` r
+
 identical(5, 2+3)
 ```
 
@@ -38,12 +40,14 @@ The following code will, depending on the platform not yield perfect
 identity but should be (nearly) given the precision of the platform:
 
 ``` r
+
 all.equal(1/1000000000*7, 0.000000007)
 ```
 
     ## [1] TRUE
 
 ``` r
+
 identical(1/1000000000*7, 0.000000007)
 ```
 

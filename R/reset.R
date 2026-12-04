@@ -37,6 +37,7 @@ reset <- function(interactive = NULL) {
     }
   }
 
-  unlink(files)
+  removed <- file.remove(files)
+  if (any(isFALSE(removed))) warning("Not all files could be deleted.")
   invisible(files)
 }

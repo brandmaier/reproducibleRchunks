@@ -12,6 +12,7 @@ which only the newly declared variables `x` and `y` are subject to a
 reproducibility check but not the plot:
 
 ``` r
+
 x <- seq(1,10,.1)
 y <- sin(x)
 plot(x,y)

@@ -13,12 +13,14 @@ the following code blocks with failures to reproduce get a light red
 background color.
 
 ``` r
+
 library(reproducibleRchunks)
 ```
 
 The following code is set up to reproduce fine:
 
 ``` r
+
 a <- 1
 b <- 2
 ```
@@ -32,14 +34,15 @@ b <- 2
 The next code block is set up to fail:
 
 ``` r
+
 today <- date()
 rnd <- rnorm(1)
 ```
 
 ##### Code Chunk Reproduction Report
 
-- ❌.Random.seed: **REPRODUCTION FAILED** Fingerprints are not
-  identical.
+\[x\] Reproduction error! Variable .Random.seed was not defined in this
+chunk!
 
 - ❌rnd: **REPRODUCTION FAILED** Fingerprints are not identical.
 

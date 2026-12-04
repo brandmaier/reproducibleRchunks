@@ -111,3 +111,50 @@ if (nrow(repro_table) > 0) {
   print("No reproducibility information available yet.")
 }
 ```
+
+# Foldable reports
+
+Using the following code, we can wrap the reproducibility report into a foldable report that takes up minimal space in the document and can be expanded for details:
+
+```{r}
+options(reproducibleRchunks.templates = list(
+  html = paste0(
+    '<details class="repro-card">\n',
+    '<summary>Click here for the ${title}</summary>\n',
+    '<div class="repro-card-body" style="padding: 0.75rem; background: #f5f5f5;">\n\n',
+    '${content}\n\n',
+    '</div>\n',
+    '</details>\n'
+  )
+))
+```
+
+<style>
+.repro-card {
+  margin-block: 0.75rem;
+  border: 1px solid currentColor;
+  border-radius: 0.5rem;
+}
+
+.repro-card > summary {
+  padding: 0.65rem 0.85rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.repro-card-body {
+  max-height: 16rem;
+  overflow: auto;
+  padding: 0 0.85rem 0.75rem;
+  overflow-wrap: anywhere;
+}
+</style>
+
+And here is a code chunk with the foldable reproducibility report:
+
+```{reproducibleR morerandomness}
+set.seed(98345)
+more_numbers <- rnorm(10, mean = 0, sd = 1)
+```
+
+Note that the document used some CSS commands to format the appearance of the report. See the document source code for the definitions of the classe `.repro-card` and `.repro-card-body` if you want to use this exact style.

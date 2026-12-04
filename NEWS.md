@@ -1,6 +1,10 @@
-# reproducibleRchunks 1.3.0 (work in progress)
+# reproducibleRchunks 1.2.2
 
-* Quarto support (work in progress)
+* Fixed errors in some vignettes that indicated reproduction errors because wrong vignette JSON files where shipped with 1.2.1 
+* Fixed bug: reset() can delete unrelated JSON files. Fixed a matching error in get_all_metadata_files() which matched too many files
+* Fixed bug: missing outputs can pass reproducibility checks. 
+* Fixed bug: A value left over from an earlier chunk can satisfy a reproducibility check.
+* Fixed bug: Numerical precision was not handled properly when comparing results
 
 # reproducibleRchunks 1.2.1
 

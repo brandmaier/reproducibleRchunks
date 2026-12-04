@@ -39,6 +39,7 @@ Andreas M. Brandmaier
 ## Examples
 
 ``` r
+
 reproducibleR(knitr::opts_chunk$merge(list(engine="reproducibleR",code="1+1")))
 #> [1] "1+1"
 ```

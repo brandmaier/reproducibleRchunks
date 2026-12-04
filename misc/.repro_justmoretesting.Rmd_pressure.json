@@ -14,7 +14,7 @@
         "names": {
           "type": "character",
           "attributes": {},
-          "value": ["hashing", "hashing_algorithm", "hashing_package", "hashing_package_version", "digits", "R_version", "code_fingerprint"]
+          "value": ["hashing", "hashing_algorithm", "hashing_package", "hashing_package_version", "digits", "R_version", "packages", "code_fingerprint"]
         }
       },
       "value": [
@@ -108,27 +108,27 @@
             {
               "type": "character",
               "attributes": {},
-              "value": ["4.2"]
+              "value": ["5.1"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["2024"]
+              "value": ["2025"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["10"]
+              "value": ["06"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["31"]
+              "value": ["13"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["87279"]
+              "value": ["88306"]
             },
             {
               "type": "character",
@@ -138,19 +138,30 @@
             {
               "type": "character",
               "attributes": {},
-              "value": ["R version 4.4.2 (2024-10-31 ucrt)"]
+              "value": ["R version 4.5.1 (2025-06-13 ucrt)"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["Pile of Leaves"]
+              "value": ["Great Square Root"]
             }
           ]
         },
         {
           "type": "character",
+          "attributes": {
+            "names": {
+              "type": "character",
+              "attributes": {},
+              "value": ["reproducibleRchunks"]
+            }
+          },
+          "value": ["reproducibleRchunks"]
+        },
+        {
+          "type": "character",
           "attributes": {},
-          "value": ["58c5e65993c59bf40adf8f1097ab0eece8e4ef0e6f0a6b1f1c3cf753fc7e265e"]
+          "value": ["9494ddd9c62de18c4ce8b546f146ff77a9385e85eeec96c96fe3db236ae4373b"]
         }
       ]
     },
@@ -160,14 +171,14 @@
         "names": {
           "type": "character",
           "attributes": {},
-          "value": ["p"]
+          "value": ["y"]
         }
       },
       "value": [
         {
           "type": "character",
           "attributes": {},
-          "value": ["55907bf2e615ed46c7b55671ef5ef86a10f1653fd4706ad49c1fcc945c6fe3f6"]
+          "value": ["cb9093a51074a59c1fb2e326b1b004a1fb6f4cdc0d537c8c3cb1c3446e8667e1"]
         }
       ]
     }

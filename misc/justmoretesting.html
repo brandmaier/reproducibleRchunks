@@ -10,9 +10,9 @@
 
 
 
-<meta name="date" content="2024-06-17" />
+<meta name="date" content="2025-09-10" />
 
-<title>Test Suite</title>
+<title>Untitled</title>
 
 <script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
 // be compatible with the behavior of Pandoc < 2.8).
@@ -349,61 +349,36 @@ display: none;
 
 
 
-<h1 class="title toc-ignore">Test Suite</h1>
-<h4 class="date">2024-06-17</h4>
+<h1 class="title toc-ignore">Untitled</h1>
+<h4 class="date">2025-09-10</h4>
 
 </div>
 
 
-<div id="test-suite" class="section level2">
-<h2>Test Suite</h2>
-<p>This test suite is for manual testing of whether code chunk options
-work properly. We are testing the following chunk options:</p>
-<ul>
-<li><code>include</code> runs the code but doesn’t show the code or
-results in the document</li>
-<li><code>echo</code> prevents code, but not the results from appearing
-in the document</li>
-</ul>
-<div id="test-1-default-options" class="section level3">
-<h3>Test 1: Default options</h3>
-<p>This is supposed to show code, results and report:</p>
-<pre class="reproducibler"><code>a &lt;- 1
-b &lt;- a + 10</code></pre>
-<p>11</p>
-<div style="border: 3px solid black; padding: 10px 10px 10px 10px; background-color: #EEEEEE;">
-<h5>
-Code Chunk Reproduction Report
-</h5>
-<ul>
-<li><p>✅ a: REPRODUCTION SUCCESSFUL</p></li>
-<li><p>✅ b: REPRODUCTION SUCCESSFUL</p></li>
-</ul>
+<div id="r-markdown" class="section level2">
+<h2>R Markdown</h2>
+<p>This is an R Markdown document. Markdown is a simple formatting
+syntax for authoring HTML, PDF, and MS Word documents. For more details
+on using R Markdown see <a href="http://rmarkdown.rstudio.com" class="uri">http://rmarkdown.rstudio.com</a>.</p>
+<p>When you click the <strong>Knit</strong> button a document will be
+generated that includes both content as well as the output of any
+embedded R code chunks within the document. You can embed an R code
+chunk like this:</p>
+<pre class="r cars"><code>x&lt;-11</code></pre>
+<style> </style>
 </div>
-</div>
-<div id="test-2-echo-false" class="section level3">
-<h3>Test 2: Echo = FALSE</h3>
-<p>This is supposed to show results and report but not the code:</p>
-<p>12</p>
-<div style="border: 3px solid black; padding: 10px 10px 10px 10px; background-color: #EEEEEE;">
-<h5>
-Code Chunk Reproduction Report
-</h5>
-<ul>
-<li>✅ summe: REPRODUCTION SUCCESSFUL</li>
-</ul>
-</div>
-</div>
-<div id="test-3-echo-false-and-report-false" class="section level3">
-<h3>Test 3: echo = false and report = FALSE</h3>
-<p>This is supposed to only show the result (12)</p>
-<p>12</p>
-</div>
-<div id="test-4-eval-false" class="section level3">
-<h3>Test 4: Eval = FALSE</h3>
-<p>This is supposed to only show the code</p>
-<pre class="reproducibler"><code>summe3 &lt;- a + b</code></pre>
-</div>
+<div id="including-plots" class="section level2">
+<h2>Including Plots</h2>
+<p>You can also embed plots, for example:</p>
+<pre class="r pressure"><code>print(x*2)</code></pre>
+<pre><code>## [1] 22</code></pre>
+<pre class="r pressure"><code>y&lt;-x*2+1</code></pre>
+<style>
+.pressure{background-color:#fff0f0;}
+</style>
+<p>Note that the <code>echo = FALSE</code> parameter was added to the
+code chunk to prevent printing of the R code that generated the
+plot.</p>
 </div>
 
 

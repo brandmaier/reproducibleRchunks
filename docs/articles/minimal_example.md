@@ -28,6 +28,7 @@ model <- lm(y~x)
 ````
 
 ``` r
+
 x <- 1:6
 y <- c(4, 8, 15, 16, 23, 42 )
 
@@ -36,7 +37,7 @@ model <- lm(y~x)
 
 ###### Code Chunk Reproduction Report
 
-- ✅model: REPRODUCTION SUCCESSFUL
+- ❌model: **REPRODUCTION FAILED** Fingerprints are not identical.
 
 - ✅x: REPRODUCTION SUCCESSFUL
 

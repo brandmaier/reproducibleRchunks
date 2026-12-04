@@ -14,7 +14,7 @@
         "names": {
           "type": "character",
           "attributes": {},
-          "value": ["hashing", "hashing_algorithm", "hashing_package", "hashing_package_version", "digits", "R_version", "code_fingerprint"]
+          "value": ["hashing", "hashing_algorithm", "hashing_package", "hashing_package_version", "digits", "R_version", "packages", "reproducibleRchunks_package_version", "code_fingerprint"]
         }
       },
       "value": [
@@ -46,14 +46,14 @@
             {
               "type": "integer",
               "attributes": {},
-              "value": [0, 6, 37]
+              "value": [0, 6, 39]
             }
           ]
         },
         {
           "type": "double",
           "attributes": {},
-          "value": [10]
+          "value": [7]
         },
         {
           "type": "list",
@@ -108,27 +108,27 @@
             {
               "type": "character",
               "attributes": {},
-              "value": ["4.2"]
+              "value": ["6.0"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["2024"]
+              "value": ["2026"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["10"]
+              "value": ["04"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["31"]
+              "value": ["24"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["87279"]
+              "value": ["89956"]
             },
             {
               "type": "character",
@@ -138,19 +138,47 @@
             {
               "type": "character",
               "attributes": {},
-              "value": ["R version 4.4.2 (2024-10-31 ucrt)"]
+              "value": ["R version 4.6.0 (2026-04-24 ucrt)"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["Pile of Leaves"]
+              "value": ["Because it was There"]
+            }
+          ]
+        },
+        {
+          "type": "character",
+          "attributes": {
+            "names": {
+              "type": "character",
+              "attributes": {},
+              "value": ["reproducibleRchunks"]
+            }
+          },
+          "value": ["reproducibleRchunks"]
+        },
+        {
+          "type": "list",
+          "attributes": {
+            "class": {
+              "type": "character",
+              "attributes": {},
+              "value": ["package_version", "numeric_version"]
+            }
+          },
+          "value": [
+            {
+              "type": "integer",
+              "attributes": {},
+              "value": [1, 2, 21]
             }
           ]
         },
         {
           "type": "character",
           "attributes": {},
-          "value": ["49a0bfd265ddde8e45a920a0cc9e912c85910e0316c37184a495ebba5fc6f170"]
+          "value": ["853ec339cc8341a80b977d4c1e4ed37177f9c477b4f87cf1f9e850906a3503de"]
         }
       ]
     },
@@ -160,19 +188,14 @@
         "names": {
           "type": "character",
           "attributes": {},
-          "value": ["x", "y"]
+          "value": ["more_numbers"]
         }
       },
       "value": [
         {
           "type": "character",
           "attributes": {},
-          "value": ["cec905538c40cc72a931e5acc859f1a71ceb6e1b2ac3901b9e17a0abfcd03fbf"]
-        },
-        {
-          "type": "character",
-          "attributes": {},
-          "value": ["34d71df050ffac15622530fe0b92da87dd405acde494885c3806ad2a735a5a71"]
+          "value": ["deab3601074e48f79d1246b4576b4afd14d1c644af27a887ba08663d77241844"]
         }
       ]
     }

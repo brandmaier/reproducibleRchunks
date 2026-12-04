@@ -7,8 +7,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>Using renv with reproducibleRchunks • reproducibleRchunks</title>
 <script src="../deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<link href="../deps/bootstrap-5.3.1/bootstrap.min.css" rel="stylesheet">
-<script src="../deps/bootstrap-5.3.1/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
+<link href="../deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
+<script src="../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Using renv with reproducibleRchunks">
 </head>
@@ -20,7 +20,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">reproducibleRchunks</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.2.1</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.2.21</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -67,7 +67,7 @@
                         <h4 data-toc-skip class="author">Andreas
 Brandmaier</h4>
             
-            <h4 data-toc-skip class="date">2026-10-22</h4>
+            <h4 data-toc-skip class="date">2026-12-04</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/brandmaier/reproducibleRchunks/blob/HEAD/vignettes/renv_example.Rmd" class="external-link"><code>vignettes/renv_example.Rmd</code></a></small>
       <div class="d-none name"><code>renv_example.Rmd</code></div>
@@ -115,6 +115,7 @@ code chunk could now be a part of an R Markdown document inside your
 project:</p>
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://personality-project.org/r/psych/" class="external-link">psych</a></span><span class="op">)</span></span>
+<span><span class="co">#&gt; Warning: package 'psych' was built under R version 4.6.1</span></span>
 <span></span>
 <span><span class="co"># Use the first 200 cases of the bfi dataset for speed</span></span>
 <span><span class="va">bfi_subset</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">bfi</span>, <span class="fl">200</span><span class="op">)</span></span>
@@ -159,7 +160,7 @@ project:</p>
 <span><span class="co">#&gt; The root mean square of the residuals (RMSR) is  0.03 </span></span>
 <span><span class="co">#&gt; The df corrected root mean square of the residuals is  0.05 </span></span>
 <span><span class="co">#&gt; </span></span>
-<span><span class="co">#&gt; The harmonic n.obs is  199 with the empirical chi square  19.98  with prob &lt;  0.33 </span></span>
+<span><span class="co">#&gt; The harmonic n.obs is  199 with the empirical chi square  9.99  with prob &lt;  0.93 </span></span>
 <span><span class="co">#&gt; The total n.obs was  200  with Likelihood Chi Square =  24.42  with prob &lt;  0.14 </span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Tucker Lewis Index of factoring reliability =  0.961</span></span>
@@ -168,16 +169,17 @@ project:</p>
 <span><span class="co">#&gt; Fit based upon off diagonal values = 0.98</span></span>
 <span><span class="co">#&gt; Measures of factor score adequacy             </span></span>
 <span><span class="co">#&gt;                                                    MR2  MR1   MR3</span></span>
-<span><span class="co">#&gt; Correlation of (regression) scores with factors   0.88 0.90  0.69</span></span>
-<span><span class="co">#&gt; Multiple R square of scores with factors          0.77 0.81  0.48</span></span>
-<span><span class="co">#&gt; Minimum correlation of possible factor scores     0.54 0.63 -0.04</span></span></code></pre></div>
+<span><span class="co">#&gt; Correlation of (regression) scores with factors   0.86 0.85  0.63</span></span>
+<span><span class="co">#&gt; Multiple R square of scores with factors          0.74 0.72  0.39</span></span>
+<span><span class="co">#&gt; Minimum correlation of possible factor scores     0.49 0.43 -0.22</span></span></code></pre></div>
 <div style="border: 3px solid black; padding: 10px 10px 10px 10px; background-color: #EEEEEE;">
 <h6>
 Code Chunk Reproduction Report
 </h6>
 <ul>
 <li><p>✅bfi_subset: REPRODUCTION SUCCESSFUL</p></li>
-<li><p>✅fa_result: REPRODUCTION SUCCESSFUL</p></li>
+<li><p>❌fa_result: <strong>REPRODUCTION FAILED</strong> Fingerprints
+are not identical.</p></li>
 </ul>
 </div>
 <p>This chunk is executed with <code>reproducibleR</code>, so
@@ -221,7 +223,7 @@ or <img src="https://img.shields.io/badge/reproduction-failed-red.svg"></p>
 </div>
 
 <div class="pkgdown-footer-right">
-  <p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.2.0.</p>
+  <p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.2.1.</p>
 </div>
 
     </footer>

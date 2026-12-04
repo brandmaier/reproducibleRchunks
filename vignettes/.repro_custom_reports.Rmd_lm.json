@@ -14,7 +14,7 @@
         "names": {
           "type": "character",
           "attributes": {},
-          "value": ["hashing", "hashing_algorithm", "hashing_package", "hashing_package_version", "digits", "R_version", "code_fingerprint"]
+          "value": ["hashing", "hashing_algorithm", "hashing_package", "hashing_package_version", "digits", "R_version", "packages", "reproducibleRchunks_package_version", "code_fingerprint"]
         }
       },
       "value": [
@@ -46,14 +46,14 @@
             {
               "type": "integer",
               "attributes": {},
-              "value": [0, 6, 37]
+              "value": [0, 6, 39]
             }
           ]
         },
         {
           "type": "double",
           "attributes": {},
-          "value": [10]
+          "value": [7]
         },
         {
           "type": "list",
@@ -108,27 +108,27 @@
             {
               "type": "character",
               "attributes": {},
-              "value": ["4.2"]
+              "value": ["5.1"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["2024"]
+              "value": ["2025"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["10"]
+              "value": ["06"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["31"]
+              "value": ["13"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["87279"]
+              "value": ["88306"]
             },
             {
               "type": "character",
@@ -138,12 +138,40 @@
             {
               "type": "character",
               "attributes": {},
-              "value": ["R version 4.4.2 (2024-10-31 ucrt)"]
+              "value": ["R version 4.5.1 (2025-06-13 ucrt)"]
             },
             {
               "type": "character",
               "attributes": {},
-              "value": ["Pile of Leaves"]
+              "value": ["Great Square Root"]
+            }
+          ]
+        },
+        {
+          "type": "character",
+          "attributes": {
+            "names": {
+              "type": "character",
+              "attributes": {},
+              "value": ["reproducibleRchunks"]
+            }
+          },
+          "value": ["reproducibleRchunks"]
+        },
+        {
+          "type": "list",
+          "attributes": {
+            "class": {
+              "type": "character",
+              "attributes": {},
+              "value": ["package_version", "numeric_version"]
+            }
+          },
+          "value": [
+            {
+              "type": "integer",
+              "attributes": {},
+              "value": [1, 2, 1]
             }
           ]
         },
@@ -167,12 +195,12 @@
         {
           "type": "character",
           "attributes": {},
-          "value": ["3e5decd335af75f5d1d29555f463cfa2ae36b25afa4eb2c1812624e7c71f90c4"]
+          "value": ["cc5623052ff6831ce809178cfc93a1f1a50105d9cea1e0365f051830b3b261ac"]
         },
         {
           "type": "character",
           "attributes": {},
-          "value": ["623c36e8741b89dfe0d60e5f78654e9d910612a0d96b8f395a49f53906c6e9e5"]
+          "value": ["c46af7f05d835566717b296cb8cb35ddcd85074395232d02d3726b5689a4fda7"]
         }
       ]
     }

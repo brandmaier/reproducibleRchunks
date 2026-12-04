@@ -12,6 +12,7 @@ simulation condition, and returns an estimate of the Pearson correlation
 of the two variables:
 
 ``` r
+
 conditions <- expand.grid(N=c(50,100),rho=c(0,0.25,0.5), iter=1:10)
 
 compute_correlation <- function(N, rho, ...) {
@@ -32,6 +33,7 @@ Last, we call the function for every simulation condition to obtain the
 estimates for all simulation conditions.
 
 ``` r
+
 results <- apply(conditions, 1, function(row) {
   do.call(compute_correlation, as.list(row))
 })
@@ -39,8 +41,8 @@ results <- apply(conditions, 1, function(row) {
 
 ###### Code Chunk Reproduction Report
 
-- ❌.Random.seed: **REPRODUCTION FAILED** Fingerprints are not
-  identical.
+\[x\] Reproduction error! Variable .Random.seed was not defined in this
+chunk!
 
 - ❌results: **REPRODUCTION FAILED** Fingerprints are not identical.
 

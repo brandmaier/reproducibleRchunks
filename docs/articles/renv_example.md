@@ -13,6 +13,7 @@ First, inside your R project, initialize `renv` to track and manage
 package dependencies:
 
 ``` r
+
 # Initialize renv
 renv::init()
 ```
@@ -23,6 +24,7 @@ inside RStudio). Next we install the `psych` package as well as the
 `reproducibleRchunks` in the managed environment:
 
 ``` r
+
 renv::install("psych")
 renv::install("reproducibleRchunks")
 ```
@@ -31,6 +33,7 @@ After installation, snapshot the project state so the lock file is
 updated:
 
 ``` r
+
 renv::snapshot(prompt = FALSE)
 ```
 
@@ -42,7 +45,9 @@ The following code chunk could now be a part of an R Markdown document
 inside your project:
 
 ``` r
+
 library(psych)
+#> Warning: package 'psych' was built under R version 4.6.1
 
 # Use the first 200 cases of the bfi dataset for speed
 bfi_subset <- head(bfi, 200)
@@ -87,7 +92,7 @@ fa_result
 #> The root mean square of the residuals (RMSR) is  0.03 
 #> The df corrected root mean square of the residuals is  0.05 
 #> 
-#> The harmonic n.obs is  199 with the empirical chi square  19.98  with prob <  0.33 
+#> The harmonic n.obs is  199 with the empirical chi square  9.99  with prob <  0.93 
 #> The total n.obs was  200  with Likelihood Chi Square =  24.42  with prob <  0.14 
 #> 
 #> Tucker Lewis Index of factoring reliability =  0.961
@@ -96,16 +101,16 @@ fa_result
 #> Fit based upon off diagonal values = 0.98
 #> Measures of factor score adequacy             
 #>                                                    MR2  MR1   MR3
-#> Correlation of (regression) scores with factors   0.88 0.90  0.69
-#> Multiple R square of scores with factors          0.77 0.81  0.48
-#> Minimum correlation of possible factor scores     0.54 0.63 -0.04
+#> Correlation of (regression) scores with factors   0.86 0.85  0.63
+#> Multiple R square of scores with factors          0.74 0.72  0.39
+#> Minimum correlation of possible factor scores     0.49 0.43 -0.22
 ```
 
 ###### Code Chunk Reproduction Report
 
 - ✅bfi_subset: REPRODUCTION SUCCESSFUL
 
-- ✅fa_result: REPRODUCTION SUCCESSFUL
+- ❌fa_result: **REPRODUCTION FAILED** Fingerprints are not identical.
 
 This chunk is executed with `reproducibleR`, so fingerprints of
 `bfi_subset` and `fa_result` are stored for later reproducibility
@@ -125,6 +130,7 @@ versions and allow them to re-run the analyses above with verified
 reproducibility.
 
 ``` r
+
 renv::restore()
 ```
 
@@ -134,6 +140,7 @@ If you host your project on GitHub, you can add a github action that
 automatically verifies reproduction in the GitHub cloud:
 
 ``` r
+
 reproducibleRchunks::use_github_action()
 ```
 

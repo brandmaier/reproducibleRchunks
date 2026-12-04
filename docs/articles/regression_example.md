@@ -5,6 +5,7 @@ analysis on the Boston housing data. We start by setting global chunk
 options and loading the required packages.
 
 ``` r
+
 library(reproducibleRchunks)
 library(MASS)
 ```
@@ -15,6 +16,7 @@ We load the Boston housing data from the `MASS` package and display the
 first rows to get an overview of the variables.
 
 ``` r
+
 boston <- MASS::Boston
 knitr::kable(head(boston))
 ```
@@ -38,6 +40,7 @@ Next, we remove observations with extremely high or low values of `medv`
 using the IQR rule to reduce the influence of outliers.
 
 ``` r
+
 iqr_medv <- IQR(boston$medv)
 q <- quantile(boston$medv, c(0.25, 0.75))
 lower <- q[1] - 1.5 * iqr_medv
@@ -61,6 +64,7 @@ We then fit a simple linear regression predicting median house value
 from the percentage of lower status population (`lstat`).
 
 ``` r
+
 model <- lm(medv ~ lstat, data = boston)
 summary(model)
 #> 
@@ -85,7 +89,7 @@ summary(model)
 
 ###### Code Chunk Reproduction Report
 
-- ✅model: REPRODUCTION SUCCESSFUL
+- ❌model: **REPRODUCTION FAILED** Fingerprints are not identical.
 
 ## Bootstrap Coefficients
 
@@ -97,6 +101,7 @@ reproducibility and random numbers
 (<https://qcmb.psychopen.eu/index.php/qcmb/article/view/3763/3763.html>).
 
 ``` r
+
 set.seed(123)
 boot_coefs <- replicate(1000, {
   idx <- sample(nrow(boston), replace = TRUE)
@@ -110,7 +115,8 @@ boot_means
 
 ###### Code Chunk Reproduction Report
 
-- ✅.Random.seed: REPRODUCTION SUCCESSFUL
+\[x\] Reproduction error! Variable .Random.seed was not defined in this
+chunk!
 
 - ✅boot_coefs: REPRODUCTION SUCCESSFUL
 
@@ -123,6 +129,7 @@ with the fitted regression line. Since plots do return objects, they are
 not tested for reproducibility.
 
 ``` r
+
 plot(boston$lstat, boston$medv,
      xlab = "Lower status (% population)",
      ylab = "Median value of homes",

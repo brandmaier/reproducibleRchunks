@@ -210,28 +210,32 @@ reproducibleR <- function(options) {
 
       original_value <- get(var, envir = repro_env)
 
-      if (!exists(var, envir = current_env)) {
-        output <-
-          c(
-            output,
+      if (!(var %in% current_vars)) {
+        result <- paste0(
             fail_symbol(),
             "Reproduction error! Variable ",
             var,
             " was not defined in this chunk!"
           )
-        next
-      }
-      current_value <- get(var, envir = current_env)
+
+      } else {
+        current_value <- get(var, envir = current_env, inherits = FALSE)
+
 
       if (isTRUE(default_hashing())) {
 
-        digits <- default_digits()
         # downward compatibility
-        if (!utils::hasName(meta_data,"reproducibleRchunks_package_version")) {
-          # this means we are package version 1.2.0 or below
-          # which did not use rounding in hashes
-          digits <- FALSE
-        }
+        # this means we are package version 1.2.0 or below
+        # which did not use rounding in hashes
+        legacy_baseline <- !utils::hasName(
+          meta_data, "reproducibleRchunks_package_version"
+        )
+
+        # so either go to the old behavior or
+        # compare against the number of digits as stored in
+        # the meta data
+        digits <- if (legacy_baseline) FALSE else meta_data[["digits"]]
+
 
         current_value <- hash(current_value,
                   canonical_attributes=use_canonical_attributes,
@@ -257,7 +261,7 @@ reproducibleR <- function(options) {
                  default_msg_success())
         cur_attempt_successful <- TRUE
       } else {
-        err_counter = err_counter + 1
+        cur_attempt_successful <- FALSE # actually this is already FALSE
         if (isTRUE(default_hashing())) {
           errmsg <- "Fingerprints are not identical."
         } else {
@@ -314,15 +318,19 @@ reproducibleR <- function(options) {
                  default_msg_failure(),
                  errmsg)
       }
+      }
       output <- c(output, result, "\n")
 
       # store information
       add_to_repror_summary(c(label, var, cur_attempt_successful), .cache)
 
       # add stylesheet information
-      if (!cur_attempt_successful)
-       stylesheet <- paste0(stylesheet,"\n.",label,"{background-color:#fff0f0;","}","\n")
-
+      if (!cur_attempt_successful) {
+       err_counter <- err_counter + 1
+        stylesheet <- paste0(
+          stylesheet,"\n.",
+          label,"{background-color:#fff0f0;","}","\n")
+      }
     } # end for var in ...
 
 

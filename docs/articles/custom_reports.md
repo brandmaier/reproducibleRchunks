@@ -14,6 +14,7 @@ based on HTML/CSS. We draw a thin dashed line as border and fill the box
 with a light gray color. Last, we change the title.
 
 ``` r
+
 options(reproducibleRchunks.templates = list(
 html="<div style='border: 1px dashed gray;
 padding: 15px 15px 5px 15px;
@@ -33,6 +34,7 @@ In this first example we work with the `UScereal` data set from the
 on calorie content by manufacturer and prints the summary of the model.
 
 ``` r
+
 cereal_data <- MASS::UScereal
 model <- anova(lm(calories~mfr, cereal_data))
 summary(model)
@@ -43,12 +45,12 @@ summary(model)
 #>  Mean   :32.0   Mean   :124648   Mean   :4471   Mean   :1.36   Mean   :0.2523  
 #>  3rd Qu.:45.5   3rd Qu.:174087   3rd Qu.:4812   3rd Qu.:1.36   3rd Qu.:0.2523  
 #>  Max.   :59.0   Max.   :223527   Max.   :5154   Max.   :1.36   Max.   :0.2523  
-#>                                                 NA's   :1      NA's   :1
+#>                                                 NAs    :1      NAs    :1
 ```
 
 **Reproducibility Checks**  
 
-- ✅cereal_data: REPRODUCTION SUCCESSFUL
+- ❌cereal_data: **REPRODUCTION FAILED** Fingerprints are not identical.
 
 - ✅model: REPRODUCTION SUCCESSFUL
 
@@ -62,6 +64,7 @@ The next chunk demonstrates a simple linear regression. We use the
 print the model summary.
 
 ``` r
+
 animals <- MASS::Animals
 model2 <- lm(brain~body, animals)
 summary(model2)
@@ -89,7 +92,7 @@ summary(model2)
 
 - ✅animals: REPRODUCTION SUCCESSFUL
 
-- ✅model2: REPRODUCTION SUCCESSFUL
+- ❌model2: **REPRODUCTION FAILED** Fingerprints are not identical.
 
   
   
@@ -102,14 +105,15 @@ from run to run, the chunk mixes reproducible and non-reproducible
 behaviour and serves as an example of how such situations are reported.
 
 ``` r
+
 fixed_numbers <- 1:10
 numbers <- rnorm(10, mean = 0, sd = 1)
 ```
 
 **Reproducibility Checks**  
 
-- ❌.Random.seed: **REPRODUCTION FAILED** Fingerprints are not
-  identical.
+\[x\] Reproduction error! Variable .Random.seed was not defined in this
+chunk!
 
 - ✅fixed_numbers: REPRODUCTION SUCCESSFUL
 
@@ -126,6 +130,7 @@ how to extract and summarise this information. We start by counting the
 total number of variables that did not reproduce correctly:
 
 ``` r
+
 num_errors <- reproducibleRchunks::get_num_reproducibility_errors()
  ifelse(num_errors > 0,"There were some results that did not reproduce!","The entire document reproduced succesfully")
 #> [1] "There were some results that did not reproduce!"
@@ -138,16 +143,17 @@ reproduction status of each variable in each chunk, or to compute
 further summaries from. First, we obtain the table:
 
 ``` r
+
 repro_table <- reproducibleRchunks::get_reproducibility_summary()
 knitr::kable(repro_table)
 ```
 
 | Chunk  | Variable      | Success |
 |:-------|:--------------|:--------|
-| cereal | cereal_data   | TRUE    |
+| cereal | cereal_data   | FALSE   |
 | cereal | model         | TRUE    |
 | lm     | animals       | TRUE    |
-| lm     | model2        | TRUE    |
+| lm     | model2        | FALSE   |
 | random | .Random.seed  | FALSE   |
 | random | fixed_numbers | TRUE    |
 | random | numbers       | FALSE   |
@@ -156,6 +162,7 @@ Next, we summarise the table by chunk and create a bar plot that
 visualises the proportion of successful reproductions.
 
 ``` r
+
 if (nrow(repro_table) > 0) {
   prop_success <- aggregate(Success ~ Chunk, data = repro_table, FUN = mean)
   
