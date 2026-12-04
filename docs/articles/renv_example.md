@@ -52,13 +52,16 @@ library(psych)
 # Use the first 200 cases of the bfi dataset for speed
 bfi_subset <- head(bfi, 200)
 
+# set seed
+set.seed(83411)
+
 fa_result <- fa(bfi_subset[, 1:10], nfactors = 3)
 #> Loading required namespace: GPArotation
 fa_result
 #> Factor Analysis using method =  minres
 #> Call: fa(r = bfi_subset[, 1:10], nfactors = 3)
 #> Standardized loadings (pattern matrix) based upon correlation matrix
-#>      MR2   MR1   MR3   h2   u2 com
+#>      MR1   MR2   MR3   h2   u2 com
 #> A1  0.01 -0.19  0.47 0.32 0.68 1.3
 #> A2  0.10  0.51 -0.33 0.53 0.47 1.8
 #> A3  0.00  0.83  0.00 0.69 0.31 1.0
@@ -70,7 +73,7 @@ fa_result
 #> C4 -0.53  0.03  0.25 0.37 0.63 1.4
 #> C5 -0.41 -0.02  0.12 0.20 0.80 1.2
 #> 
-#>                        MR2  MR1  MR3
+#>                        MR1  MR2  MR3
 #> SS loadings           1.88 1.81 0.54
 #> Proportion Var        0.19 0.18 0.05
 #> Cumulative Var        0.19 0.37 0.42
@@ -78,9 +81,9 @@ fa_result
 #> Cumulative Proportion 0.44 0.87 1.00
 #> 
 #>  With factor correlations of 
-#>       MR2   MR1   MR3
-#> MR2  1.00  0.22 -0.13
-#> MR1  0.22  1.00 -0.36
+#>       MR1   MR2   MR3
+#> MR1  1.00  0.22 -0.13
+#> MR2  0.22  1.00 -0.36
 #> MR3 -0.13 -0.36  1.00
 #> 
 #> Mean item complexity =  1.2
@@ -100,7 +103,7 @@ fa_result
 #> BIC =  -70.95
 #> Fit based upon off diagonal values = 0.98
 #> Measures of factor score adequacy             
-#>                                                    MR2  MR1   MR3
+#>                                                    MR1  MR2   MR3
 #> Correlation of (regression) scores with factors   0.86 0.85  0.63
 #> Multiple R square of scores with factors          0.74 0.72  0.39
 #> Minimum correlation of possible factor scores     0.49 0.43 -0.22
@@ -113,7 +116,7 @@ fa_result
 
 - ✅bfi_subset: REPRODUCTION SUCCESSFUL
 
-- ❌fa_result: **REPRODUCTION FAILED** Fingerprints are not identical.
+- ✅fa_result: REPRODUCTION SUCCESSFUL
 
 This chunk is executed with `reproducibleR`, so fingerprints of
 `bfi_subset` and `fa_result` are stored for later reproducibility
