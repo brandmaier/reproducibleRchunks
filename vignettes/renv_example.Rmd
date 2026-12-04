@@ -16,6 +16,9 @@ knitr::opts_chunk$set(
 )
 
 library(reproducibleRchunks)
+
+#options(reproducibleRchunks.digits = 5)
+#options(reproducibleRchunks.hashing = FALSE)
 ```
 
 # Introduction
@@ -62,6 +65,9 @@ library(psych)
 
 # Use the first 200 cases of the bfi dataset for speed
 bfi_subset <- head(bfi, 200)
+
+# set seed
+set.seed(83411)
 
 fa_result <- fa(bfi_subset[, 1:10], nfactors = 3)
 fa_result
